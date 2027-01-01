@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 # Do not edit by hand; please use build scripts/templates to make changes
 
-docker build --file 0.173/Dockerfile -t hubci/hugo:0.173.2 -t hubci/hugo:0.173 --platform linux/amd64 .
+docker build --file 0.174/Dockerfile -t hubci/hugo:0.174.0 -t hubci/hugo:0.174 --platform linux/amd64 .
